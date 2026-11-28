@@ -20,6 +20,15 @@
       "rezerv": "",
       "song_urls": [],
       "card_url": "https://raw.githubusercontent.com/timys934/music-storage/refs/heads/main/gotovitvova.json"
+    },
+    {
+      "nick": "Onokami",
+      "author_id": "author-onokami-1795907568579",
+      "photo_url": "https://music-avatars.music.yandex.net/get-music-content/17740720/5626f547.p.8549908/600x600",
+      "bio": "Донат: https://tips.yandex.ru/guest/payment/6041760?wl=yandex_music_dark&ysclid=mx10yf4c2435439598",
+      "github": "",
+      "rezerv": "",
+      "song_urls": []
     }
   ],
   "songs": [
