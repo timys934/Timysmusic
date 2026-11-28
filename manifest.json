@@ -47,7 +47,7 @@
     {
       "song_id": "song-пряникс-musor-drop-1795905191876",
       "name": "Musor Drop",
-      "avtor": "Пряникс",
+      "avtor": "Пряникс, Готовит Вова",
       "author_url": "https://raw.githubusercontent.com/timys934/music-storage/refs/heads/main/artist-prynik1.json",
       "feats": [
         "https://raw.githubusercontent.com/timys934/music-storage/refs/heads/main/gotovitvova.json"
@@ -55,7 +55,16 @@
       "photo_url": "https://content-7.foto.my.mail.ru/bk/timys.company.english/_mobile/i-6.jpg",
       "song_url": "https://moosic.my.mail.ru/file/111a8c8d0ca99fcb2f8f224bd49b9aa5.mp3",
       "size": 0,
-      "direct_url": "https://moosic.my.mail.ru/file/111a8c8d0ca99fcb2f8f224bd49b9aa5.mp3"
+      "direct_url": "https://moosic.my.mail.ru/file/111a8c8d0ca99fcb2f8f224bd49b9aa5.mp3",
+      "authors": [
+        "Пряникс",
+        "Готовит Вова"
+      ],
+      "author_id": "author-пряникс-1795897461813",
+      "author_ids": [
+        "author-пряникс-1795897461813",
+        "author-готовит-вова-1795903238071"
+      ]
     }
   ]
 }
