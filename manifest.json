@@ -75,12 +75,14 @@
     {
       "song_id": "song-inijami-демоница-1795908025878",
       "name": "Демоница",
-      "avtor": "Inijami",
+      "avtor": "Onokami",
       "authors": [
-        "Inijami"
+        "Onokami"
       ],
-      "author_id": "",
-      "author_ids": [],
+      "author_id": "author-onokami-1795907568579",
+      "author_ids": [
+        "author-onokami-1795907568579"
+      ],
       "author_url": "",
       "feats": [],
       "photo_url": "https://avatars.yandex.net/get-music-content/17674835/9608ceae.a.42694702-1/m1000x1000",
