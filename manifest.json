@@ -1,5 +1,16 @@
 {
   "version": 1,
-  "authors": [],
+  "authors": [
+    {
+      "nick": "Пряникс",
+      "author_id": "author-пряникс-1795897461813",
+      "photo_url": "https://content.foto.my.mail.ru/bk/timys.company.english/_cover/h-3.jpg",
+      "bio": "",
+      "github": "",
+      "song_urls": [
+        "в"
+      ]
+    }
+  ],
   "songs": []
 }
