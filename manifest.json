@@ -118,6 +118,26 @@
       "song_url": "https://moosic.my.mail.ru/file/a343fa0091666b6ae2919044fbfae9a5.mp3",
       "size": 0,
       "direct_url": "https://moosic.my.mail.ru/file/a343fa0091666b6ae2919044fbfae9a5.mp3"
+    },
+    {
+      "song_id": "song-onokami-enveel-очки-1795909709313",
+      "name": "Очки",
+      "avtor": "Onokami, enveel",
+      "authors": [
+        "Onokami",
+        "enveel"
+      ],
+      "author_id": "author-onokami-1795907568579",
+      "author_ids": [
+        "author-onokami-1795907568579",
+        "author-enveel-1795908261606"
+      ],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://music-avatars.music.yandex.net/get-music-content/19035207/d8047d9a.a.42098629-1/600x600",
+      "song_url": "http://moosic.my.mail.ru/file/b69fdffbc1e39e42ff907d1fd45cf245.mp3?k2=e9a16e56a56b615319baf06c2d28ef04",
+      "size": 0,
+      "direct_url": "http://moosic.my.mail.ru/file/b69fdffbc1e39e42ff907d1fd45cf245.mp3?k2=e9a16e56a56b615319baf06c2d28ef04"
     }
   ]
 }
