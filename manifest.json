@@ -12,5 +12,16 @@
       ]
     }
   ],
-  "songs": []
+  "songs": [
+    {
+      "song_id": "song-пряникс-сереноголовый-1795899088487",
+      "name": "Сереноголовый",
+      "avtor": "Пряникс",
+      "author_url": "https://github.com/timys934/music-storage/raw/refs/heads/main/artist-prynik1.json",
+      "feats": [],
+      "photo_url": "https://content-23.foto.my.mail.ru/bk/timys.company.english/_mobile/i-4.jpg",
+      "song_url": "Сереноголовый",
+      "size": 0
+    }
+  ]
 }
