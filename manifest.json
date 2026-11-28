@@ -22,6 +22,17 @@
       "photo_url": "https://content-23.foto.my.mail.ru/bk/timys.company.english/_mobile/i-4.jpg",
       "song_url": "Сереноголовый",
       "size": 0
+    },
+    {
+      "song_id": "song-пряникс-без-названия-1795902420157",
+      "name": "Без названия",
+      "avtor": "Пряникс",
+      "author_url": "https://raw.githubusercontent.com/timys934/music-storage/refs/heads/main/artist-prynik1.json",
+      "feats": [],
+      "photo_url": "https://content-23.foto.my.mail.ru/bk/timys.company.english/_mobile/i-4.jpg",
+      "song_url": "https://moosic.my.mail.ru/file/ab7fcab6b6c2b5732c89b32d52b5bd3f.mp3",
+      "size": 0,
+      "direct_url": "https://moosic.my.mail.ru/file/ab7fcab6b6c2b5732c89b32d52b5bd3f.mp3"
     }
   ]
 }
