@@ -71,6 +71,22 @@
         "author-пряникс-1795897461813",
         "author-готовит-вова-1795903238071"
       ]
+    },
+    {
+      "song_id": "song-inijami-демоница-1795908025878",
+      "name": "Демоница",
+      "avtor": "Inijami",
+      "authors": [
+        "Inijami"
+      ],
+      "author_id": "",
+      "author_ids": [],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://avatars.yandex.net/get-music-content/17674835/9608ceae.a.42694702-1/m1000x1000",
+      "song_url": "https://moosic.my.mail.ru/file/9d3d9ecff5db174b25af9f13c97d83d2.mp3",
+      "size": 0,
+      "direct_url": "https://moosic.my.mail.ru/file/9d3d9ecff5db174b25af9f13c97d83d2.mp3"
     }
   ]
 }
