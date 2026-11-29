@@ -42,8 +42,21 @@
       "rezerv": "",
       "song_urls": [],
       "official_links": [],
-      "donations": [],
-      "awards": []
+      "donations": [
+        {
+          "title": "",
+          "amount": "",
+          "url": "https://tips.yandex.ru/guest/payment/6041760?wl=yandex_music_dark&ysclid=mx10yf4c2435439598"
+        }
+      ],
+      "awards": [
+        {
+          "icon": "🏆",
+          "title": "Топ",
+          "desc": "Песни этого исполнитиля были с чартах за поледние 2 года"
+        }
+      ],
+      "card_url": ""
     },
     {
       "nick": "Enveel",
