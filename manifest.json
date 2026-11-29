@@ -8,7 +8,17 @@
       "bio": "",
       "github": "",
       "song_urls": [],
-      "rezerv": ""
+      "rezerv": "",
+      "official_links": [],
+      "donations": [
+        {
+          "title": "Яндекс.Чаевые",
+          "amount": "",
+          "url": "https://tips.yandex.ru/guest/payment/4071994"
+        }
+      ],
+      "awards": [],
+      "card_url": ""
     },
     {
       "nick": "Готовит Вова",
@@ -18,7 +28,10 @@
       "github": "",
       "rezerv": "",
       "song_urls": [],
-      "card_url": "https://raw.githubusercontent.com/timys934/music-storage/refs/heads/main/gotovitvova.json"
+      "card_url": "https://raw.githubusercontent.com/timys934/music-storage/refs/heads/main/gotovitvova.json",
+      "official_links": [],
+      "donations": [],
+      "awards": []
     },
     {
       "nick": "Onokami",
@@ -27,7 +40,10 @@
       "bio": "Донат: https://tips.yandex.ru/guest/payment/6041760?wl=yandex_music_dark&ysclid=mx10yf4c2435439598",
       "github": "",
       "rezerv": "",
-      "song_urls": []
+      "song_urls": [],
+      "official_links": [],
+      "donations": [],
+      "awards": []
     },
     {
       "nick": "Enveel",
@@ -36,7 +52,10 @@
       "bio": "Донат: https://tips.yandex.ru/guest/payment/6035360?wl=yandex_music_dark",
       "github": "",
       "rezerv": "",
-      "song_urls": []
+      "song_urls": [],
+      "official_links": [],
+      "donations": [],
+      "awards": []
     },
     {
       "nick": "xxxylophone",
@@ -45,7 +64,10 @@
       "bio": "SoundCloud: https://on.soundcloud.com/vhI7fF83I7KaB899eO",
       "github": "",
       "rezerv": "",
-      "song_urls": []
+      "song_urls": [],
+      "official_links": [],
+      "donations": [],
+      "awards": []
     }
   ],
   "songs": [
