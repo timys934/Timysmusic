@@ -94,7 +94,11 @@
       "author_id": "author-пряникс-1795897461813",
       "author_ids": [
         "author-пряникс-1795897461813"
-      ]
+      ],
+      "music_authors": [
+        "Бунаков Тимофей Вадимович"
+      ],
+      "lyrics_authors": []
     },
     {
       "song_id": "song-пряникс-musor-drop-1795905191876",
@@ -116,7 +120,9 @@
       "author_ids": [
         "author-пряникс-1795897461813",
         "author-готовит-вова-1795903238071"
-      ]
+      ],
+      "music_authors": [],
+      "lyrics_authors": []
     },
     {
       "song_id": "song-inijami-демоница-1795908025878",
@@ -134,7 +140,9 @@
       "photo_url": "https://avatars.yandex.net/get-music-content/17674835/9608ceae.a.42694702-1/m1000x1000",
       "song_url": "https://moosic.my.mail.ru/file/9d3d9ecff5db174b25af9f13c97d83d2.mp3",
       "size": 0,
-      "direct_url": "https://moosic.my.mail.ru/file/9d3d9ecff5db174b25af9f13c97d83d2.mp3"
+      "direct_url": "https://moosic.my.mail.ru/file/9d3d9ecff5db174b25af9f13c97d83d2.mp3",
+      "music_authors": [],
+      "lyrics_authors": []
     },
     {
       "song_id": "song-onokami-enveel-melancholy-1795909037385",
@@ -154,7 +162,9 @@
       "photo_url": "https://music-avatars.music.yandex.net/get-music-content/20837190/ace40c77.a.44281373-1/m1000x1000",
       "song_url": "https://moosic.my.mail.ru/file/a343fa0091666b6ae2919044fbfae9a5.mp3",
       "size": 0,
-      "direct_url": "https://moosic.my.mail.ru/file/a343fa0091666b6ae2919044fbfae9a5.mp3"
+      "direct_url": "https://moosic.my.mail.ru/file/a343fa0091666b6ae2919044fbfae9a5.mp3",
+      "music_authors": [],
+      "lyrics_authors": []
     },
     {
       "song_id": "song-onokami-enveel-очки-1795909709313",
@@ -174,7 +184,9 @@
       "photo_url": "https://music-avatars.music.yandex.net/get-music-content/19035207/d8047d9a.a.42098629-1/600x600",
       "song_url": "http://moosic.my.mail.ru/file/b69fdffbc1e39e42ff907d1fd45cf245.mp3?k2=e9a16e56a56b615319baf06c2d28ef04",
       "size": 0,
-      "direct_url": "http://moosic.my.mail.ru/file/b69fdffbc1e39e42ff907d1fd45cf245.mp3?k2=e9a16e56a56b615319baf06c2d28ef04"
+      "direct_url": "http://moosic.my.mail.ru/file/b69fdffbc1e39e42ff907d1fd45cf245.mp3?k2=e9a16e56a56b615319baf06c2d28ef04",
+      "music_authors": [],
+      "lyrics_authors": []
     },
     {
       "song_id": "song-enveel-паралич-1795910282366",
@@ -192,7 +204,9 @@
       "photo_url": "https://images.genius.com/cc9372e23fc6967fff727c2e19840d0b.1000x1000x1.png",
       "song_url": "https://moosic.my.mail.ru/file/a4e3d070d2eecf64691fa024ad79205b.mp3",
       "size": 0,
-      "direct_url": "https://moosic.my.mail.ru/file/a4e3d070d2eecf64691fa024ad79205b.mp3"
+      "direct_url": "https://moosic.my.mail.ru/file/a4e3d070d2eecf64691fa024ad79205b.mp3",
+      "music_authors": [],
+      "lyrics_authors": []
     },
     {
       "song_id": "song-xxxylophone-servtake-gummy-girl-feat-servtake-1795934536063",
@@ -211,7 +225,9 @@
       "photo_url": "https://content.foto.my.mail.ru/bk/timys.company.english/_cover/h-9.jpg",
       "song_url": "https://moosic.my.mail.ru/file/5b10538954bf9baf8ffcc6ef022af895.mp3",
       "size": 0,
-      "direct_url": "https://moosic.my.mail.ru/file/5b10538954bf9baf8ffcc6ef022af895.mp3"
+      "direct_url": "https://moosic.my.mail.ru/file/5b10538954bf9baf8ffcc6ef022af895.mp3",
+      "music_authors": [],
+      "lyrics_authors": []
     }
   ]
 }
