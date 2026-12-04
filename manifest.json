@@ -79,7 +79,13 @@
         }
       ],
       "donations": [],
-      "awards": [],
+      "awards": [
+        {
+          "icon": "🏆",
+          "title": "В ТОПЕ",
+          "desc": ""
+        }
+      ],
       "card_url": ""
     }
   ],
