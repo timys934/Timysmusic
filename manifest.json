@@ -72,9 +72,15 @@
       "github": "",
       "rezerv": "",
       "song_urls": [],
-      "official_links": [],
+      "official_links": [
+        {
+          "title": "Soundcloud",
+          "url": "https://on.soundcloud.com/vhI7fF83I7KaB899eO"
+        }
+      ],
       "donations": [],
-      "awards": []
+      "awards": [],
+      "card_url": ""
     }
   ],
   "songs": [
