@@ -93,6 +93,30 @@
         }
       ],
       "card_url": ""
+    },
+    {
+      "nick": "чокоипай",
+      "author_id": "chokoipay",
+      "photo_url": "https://music-avatars.music.yandex.net/get-music-content/17674835/787bac8a.p.25555725/m1000x1000",
+      "bio": "",
+      "github": "",
+      "rezerv": "",
+      "card_url": "",
+      "song_urls": [],
+      "official_links": [
+        {
+          "title": "Яндекс.Музыка",
+          "url": "https://music.yandex.ru/artist/25555725"
+        }
+      ],
+      "donations": [],
+      "awards": [
+        {
+          "icon": "🏆",
+          "title": "Извени но нет",
+          "desc": "Автор мема извени но нет"
+        }
+      ]
     }
   ],
   "songs": [
