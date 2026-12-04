@@ -31,7 +31,13 @@
       "card_url": "https://raw.githubusercontent.com/timys934/music-storage/refs/heads/main/gotovitvova.json",
       "official_links": [],
       "donations": [],
-      "awards": []
+      "awards": [
+        {
+          "icon": "🏆",
+          "title": "Удалить?",
+          "desc": ""
+        }
+      ]
     },
     {
       "nick": "Onokami",
