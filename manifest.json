@@ -272,6 +272,32 @@
       "direct_url": "https://moosic.my.mail.ru/file/5b10538954bf9baf8ffcc6ef022af895.mp3",
       "music_authors": [],
       "lyrics_authors": []
+    },
+    {
+      "song_id": "song-pohodu-rok-zvezda-mxa2uxyb",
+      "name": "Походу рок звезда",
+      "avtor": "чокоипай",
+      "authors": [
+        "чокоипай"
+      ],
+      "author_id": "chokoipay",
+      "author_ids": [
+        "chokoipay"
+      ],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://content.foto.my.mail.ru/bk/timys.company.english/_cover/h-11.jpg",
+      "song_url": "https://moosic.my.mail.ru/file/6eb089eb4b1af793931c9e1b19e47fda.mp3",
+      "size": "",
+      "music_authors": [
+        "Марк Звено",
+        "Максим Валерьевич Безгин"
+      ],
+      "lyrics_authors": [
+        "Марк Звено",
+        "Максим Валерьевич Безгин"
+      ],
+      "direct_url": "https://moosic.my.mail.ru/file/6eb089eb4b1af793931c9e1b19e47fda.mp3"
     }
   ]
 }
