@@ -117,6 +117,25 @@
           "desc": "Автор мема извени но нет"
         }
       ]
+    },
+    {
+      "nick": "Монеточка",
+      "author_id": "monetochka",
+      "photo_url": "https://avatars.yandex.net/get-music-content/118603/db8cfb7b.p.4623000/m1000x1000",
+      "bio": "",
+      "github": "",
+      "rezerv": "",
+      "card_url": "",
+      "song_urls": [],
+      "official_links": [],
+      "donations": [],
+      "awards": [
+        {
+          "icon": "🏆",
+          "title": "Автор признан иноагентом",
+          "desc": "Автор признан иноагентом в РФ"
+        }
+      ]
     }
   ],
   "songs": [
