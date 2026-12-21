@@ -325,8 +325,10 @@
       "authors": [
         "Монеточка"
       ],
-      "author_id": "",
-      "author_ids": [],
+      "author_id": "monetochka",
+      "author_ids": [
+        "monetochka"
+      ],
       "author_url": "",
       "feats": [],
       "photo_url": "https://avatars.mds.yandex.net/get-entity_search/935097/308920142/S600xU",
