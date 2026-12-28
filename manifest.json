@@ -136,6 +136,24 @@
           "desc": "Автор признан иноагентом в РФ"
         }
       ]
+    },
+    {
+      "nick": "nyan.mp3",
+      "author_id": "nyan-mp3",
+      "photo_url": "https://avatars.mds.yandex.net/i?id=74f0dd0c9c7fd23908bb4506d9b19672_l-4473749-images-thumbs&n=13",
+      "bio": "",
+      "github": "",
+      "rezerv": "",
+      "card_url": "",
+      "song_urls": [],
+      "official_links": [
+        {
+          "title": "Яндекс.Музыка",
+          "url": "https://music.yandex.ru/artist/17498013?ref_id=3B9F5A42-0529-4543-8218-22990FD049F9"
+        }
+      ],
+      "donations": [],
+      "awards": []
     }
   ],
   "songs": [
