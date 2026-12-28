@@ -536,6 +536,26 @@
       "music_authors": [],
       "lyrics_authors": [],
       "direct_url": "https://lmusic.kz/api/download/405854"
+    },
+    {
+      "song_id": "song-ya-zanyat-my7svs7e",
+      "name": "Я занят (!)",
+      "avtor": "nyan.mp3",
+      "authors": [
+        "nyan.mp3"
+      ],
+      "author_id": "nyan-mp3",
+      "author_ids": [
+        "nyan-mp3"
+      ],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://s3.rs-cont.ru/ruscontent/media/lmusic.kz/images/cover/nyan-mp3-ya-zanyat.jpeg",
+      "song_url": "https://lmusic.kz/api/download/271013",
+      "size": "",
+      "music_authors": [],
+      "lyrics_authors": [],
+      "direct_url": "https://lmusic.kz/api/download/271013"
     }
   ]
 }
