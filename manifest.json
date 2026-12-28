@@ -680,6 +680,26 @@
       "music_authors": [],
       "lyrics_authors": [],
       "direct_url": "https://lmusic.kz/api/download/408940"
+    },
+    {
+      "song_id": "song-sneg-s-dozhdem-segodnya-ne-prekratitsya-my7tcl1s",
+      "name": "Снег с дождём сегодня не прекратится",
+      "avtor": "чокоипай",
+      "authors": [
+        "чокоипай"
+      ],
+      "author_id": "chokoipay",
+      "author_ids": [
+        "chokoipay"
+      ],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://s3.rs-cont.ru/ruscontent/media/lmusic.kz/images/cover/chokoipaj-sneg-s-dozhdem-segodnya-ne-prekratitsya.jpeg",
+      "song_url": "https://lmusic.kz/api/download/326226",
+      "size": "",
+      "music_authors": [],
+      "lyrics_authors": [],
+      "direct_url": "https://lmusic.kz/api/download/326226"
     }
   ]
 }
