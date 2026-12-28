@@ -355,6 +355,26 @@
       "music_authors": [],
       "lyrics_authors": [],
       "direct_url": "https://my.mail.ru/music/songs/%D0%BC%D0%BE%D0%BD%D0%B5%D1%82%D0%BE%D1%87%D0%BA%D0%B0-%D0%BA%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9-%D1%80%D0%B0%D0%B7-7169f0920b7371eab6394181a5d088c5"
+    },
+    {
+      "song_id": "song-bezdomnyy-korol-my7ry1u7",
+      "name": "Бездомный король",
+      "avtor": "nyan.mp3",
+      "authors": [
+        "nyan.mp3"
+      ],
+      "author_id": "nyan-mp3",
+      "author_ids": [
+        "nyan-mp3"
+      ],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://avatars.mds.yandex.net/i?id=2a000001a2b401572c8044ef679d074e311e-1324586-fast-images&n=13",
+      "song_url": "https://storage6.lightaudio.ru/dm/39a472a1/3bb50976/nyan.mp3%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%D0%B4%D0%BE%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D1%8C.mp3?d=107&v=fb80534212",
+      "size": "",
+      "music_authors": [],
+      "lyrics_authors": [],
+      "direct_url": "https://storage6.lightaudio.ru/dm/39a472a1/3bb50976/nyan.mp3%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%D0%B4%D0%BE%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D1%8C.mp3?d=107&v=fb80534212"
     }
   ]
 }
