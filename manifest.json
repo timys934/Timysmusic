@@ -495,6 +495,27 @@
       "music_authors": [],
       "lyrics_authors": [],
       "direct_url": "https://lmusic.kz/api/download/694582"
+    },
+    {
+      "song_id": "song-u-batarey-remake-my7ssp08",
+      "name": "У батарей (Remake)",
+      "avtor": "nyan.mp3, German Geraskin",
+      "authors": [
+        "nyan.mp3",
+        "German Geraskin"
+      ],
+      "author_id": "nyan-mp3",
+      "author_ids": [
+        "nyan-mp3"
+      ],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://s3.rs-cont.ru/ruscontent/media/lmusic.kz/images/cover/nyan-mp3-german-geraskin-u-batarej-remake.webp",
+      "song_url": "https://lmusic.kz/api/download/557356",
+      "size": "",
+      "music_authors": [],
+      "lyrics_authors": [],
+      "direct_url": "https://lmusic.kz/api/download/557356"
     }
   ]
 }
