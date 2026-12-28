@@ -375,6 +375,26 @@
       "music_authors": [],
       "lyrics_authors": [],
       "direct_url": "https://storage6.lightaudio.ru/dm/39a472a1/3bb50976/nyan.mp3%20%E2%80%94%20%D0%B1%D0%B5%D0%B7%D0%B4%D0%BE%D0%BC%D0%BD%D1%8B%D0%B9%20%D0%BA%D0%BE%D1%80%D0%BE%D0%BB%D1%8C.mp3?d=107&v=fb80534212"
+    },
+    {
+      "song_id": "song-druzya-i-podrugi-my7s5g4r",
+      "name": "Друзья и подруги (!)",
+      "avtor": "nyan.mp3",
+      "authors": [
+        "nyan.mp3"
+      ],
+      "author_id": "nyan-mp3",
+      "author_ids": [
+        "nyan-mp3"
+      ],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://s3.rs-cont.ru/ruscontent/media/lmusic.kz/images/album_cover/digitalcastle.webp",
+      "song_url": "https://lmusic.kz/api/download/694663",
+      "size": "",
+      "music_authors": [],
+      "lyrics_authors": [],
+      "direct_url": "https://lmusic.kz/api/download/694663"
     }
   ]
 }
