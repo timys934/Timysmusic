@@ -1279,6 +1279,23 @@
       "size": "",
       "music_authors": [],
       "lyrics_authors": []
+    },
+    {
+      "song_id": "song-tayga-my95rufu",
+      "name": "Тайга (!)",
+      "avtor": "Ленинград",
+      "authors": [
+        "Ленинград"
+      ],
+      "author_id": "",
+      "author_ids": [],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://s3.rs-cont.ru/ruscontent/media/lmusic.kz/images/cover/leningrad-tajga.jpeg",
+      "song_url": "https://lmusic.kz/api/download/280157",
+      "size": "",
+      "music_authors": [],
+      "lyrics_authors": []
     }
   ],
   "playlists": [],
