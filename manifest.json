@@ -1165,6 +1165,26 @@
       "music_authors": [],
       "lyrics_authors": [],
       "direct_url": "https://muz.zvukofon.com/dl/337653190/Mari_Krajjmbreri_GUF_-_31_fevralya_(musportal.org).mp3"
+    },
+    {
+      "song_id": "song-segodnya-moy-luchshiy-den-my8fjtqw",
+      "name": "Сегодня мой лучший день",
+      "avtor": "Мари Краймбрери",
+      "authors": [
+        "Мари Краймбрери"
+      ],
+      "author_id": "mari-kraymbreri",
+      "author_ids": [
+        "mari-kraymbreri"
+      ],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://s3.rs-cont.ru/ruscontent/media/lmusic.kz/images/cover/mari-krajmbreri-segodnya-moj-luchshij-den.jpeg",
+      "song_url": "https://lmusic.kz/api/download/249514",
+      "size": "",
+      "music_authors": [],
+      "lyrics_authors": [],
+      "direct_url": "https://lmusic.kz/api/download/249514"
     }
   ]
 }
