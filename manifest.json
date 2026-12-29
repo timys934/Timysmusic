@@ -1245,6 +1245,23 @@
       "music_authors": [],
       "lyrics_authors": [],
       "direct_url": "https://lmusic.kz/api/download/35217"
+    },
+    {
+      "song_id": "song-napishi-my95muu4",
+      "name": "Напиши",
+      "avtor": "Ленинград",
+      "authors": [
+        "Ленинград"
+      ],
+      "author_id": "",
+      "author_ids": [],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://s3.rs-cont.ru/ruscontent/media/lmusic.kz/images/cover/leningrad-napishi.jpeg",
+      "song_url": "https://lmusic.kz/api/download/328695",
+      "size": "",
+      "music_authors": [],
+      "lyrics_authors": []
     }
   ],
   "playlists": [],
