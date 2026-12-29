@@ -1246,5 +1246,25 @@
       "lyrics_authors": [],
       "direct_url": "https://lmusic.kz/api/download/35217"
     }
+  ],
+  "playlists": [],
+  "albums": [
+    {
+      "album_id": "al-digital-castle",
+      "name": "digital.castle",
+      "artist": "nyan.mp3",
+      "photo_url": "https://s3.rs-cont.ru/ruscontent/media/lmusic.kz/images/album_cover/digitalcastle.webp",
+      "desc": "",
+      "song_ids": [
+        "song-bezdomnyy-korol-my7ry1u7",
+        "song-odinokie-slugi-my7sardm",
+        "song-druzya-i-podrugi-my7s5g4r",
+        "song-esli-ya-budu-v-srednevekove-u-menya-budet-ogromnyy-mech-my7sg6ob",
+        "song-pismo-my7si5rl",
+        "song-dom-my7sjnwe",
+        "song-proklyatyy-kuznec-my7sku50",
+        "song-u-batarey-my7swxjv"
+      ]
+    }
   ]
 }
