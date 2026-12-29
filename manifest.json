@@ -1147,14 +1147,16 @@
     },
     {
       "song_id": "song-segodnya-moy-luchshiy-den-my8febkk",
-      "name": "Сегодня мой лучший день",
+      "name": "31 февраля",
       "avtor": "Гуф, Мари Краймбрери",
       "authors": [
         "Гуф",
         "Мари Краймбрери"
       ],
-      "author_id": "",
-      "author_ids": [],
+      "author_id": "mari-kraymbreri",
+      "author_ids": [
+        "mari-kraymbreri"
+      ],
       "author_url": "",
       "feats": [],
       "photo_url": "https://avatars.yandex.net/get-music-content/117546/1c131b55.a.6858754-1/m1000x1000",
