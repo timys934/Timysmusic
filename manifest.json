@@ -1225,6 +1225,26 @@
       "music_authors": [],
       "lyrics_authors": [],
       "direct_url": "https://lmusic.kz/api/download/225256"
+    },
+    {
+      "song_id": "song-pryatalas-v-vannoy-my8fnpmu",
+      "name": "Пряталась В Ванной",
+      "avtor": "Мари Краймбрери",
+      "authors": [
+        "Мари Краймбрери"
+      ],
+      "author_id": "mari-kraymbreri",
+      "author_ids": [
+        "mari-kraymbreri"
+      ],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://s3.rs-cont.ru/ruscontent/media/lmusic.kz/images/cover/mari-krajmbreri-pryatalas-v-vannoj.jpeg",
+      "song_url": "https://lmusic.kz/api/download/35217",
+      "size": "",
+      "music_authors": [],
+      "lyrics_authors": [],
+      "direct_url": "https://lmusic.kz/api/download/35217"
     }
   ]
 }
