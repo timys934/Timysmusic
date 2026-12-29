@@ -1262,6 +1262,23 @@
       "size": "",
       "music_authors": [],
       "lyrics_authors": []
+    },
+    {
+      "song_id": "song-voyazh-my95oe18",
+      "name": "Вояж (!)",
+      "avtor": "Ленинград",
+      "authors": [
+        "Ленинград"
+      ],
+      "author_id": "",
+      "author_ids": [],
+      "author_url": "",
+      "feats": [],
+      "photo_url": "https://s3.rs-cont.ru/ruscontent/media/lmusic.kz/images/cover/leningrad-voyazh.jpeg",
+      "song_url": "https://lmusic.kz/api/download/342801",
+      "size": "",
+      "music_authors": [],
+      "lyrics_authors": []
     }
   ],
   "playlists": [],
